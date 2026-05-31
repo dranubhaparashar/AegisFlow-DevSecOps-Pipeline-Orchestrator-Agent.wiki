@@ -50,9 +50,3 @@ AegisFlow is an agentic DevSecOps cockpit for Azure Function repositories — su
 **AegisFlow** helps engineering teams validate DevSecOps readiness before pull request approval and deployment.
 
 It checks repository structure, CI/CD files, security scans, testing, coverage, SonarQube readiness, evidence generation, and governance status. It also provides AI-assisted failure explanation and approved fix-plan workflows.
-
----
-
-## Maintainer
-
-Maintained by **@dranubhaparashar**
